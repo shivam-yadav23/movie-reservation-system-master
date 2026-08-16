@@ -1,5 +1,4 @@
 ## Movie Reservation System
-Project Link - https://roadmap.sh/projects/movie-reservation-system
 
 ### Features
 - ### Authentication and Authorization
